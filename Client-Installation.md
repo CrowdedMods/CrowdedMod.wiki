@@ -1,5 +1,5 @@
 To make mod work, you need two pieces. Custom server ([Impostor](https://github.com/Impostor/Impostor)) with custom plugin and a client-side mod.
-After installing this mod, you need to also setup servers.txt.
+</ br>After installing this mod, you need to also setup servers.txt.
 ### Method 1 (the easiest)
 Use the installer. Coming soon.
 ### Method 2 (recommended)
