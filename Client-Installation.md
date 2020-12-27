@@ -17,5 +17,5 @@ Use the installer. Coming soon.
 ### Method 3b (for security paranoid)
 1. Set up development environment (tutorial coming soon).
 2. Install BepInEx x86
-3. Compile CrowdedMod and put it in BepInEx plugins folder
+3. Compile CrowdedMod youself and put it in BepInEx plugins folder
 
