@@ -3,10 +3,10 @@ This file should be located in Among Us game directory and either obtained by as
 
 ### servers.txt template
 Lines marked with # are ignored by servers parser.
-`# Name ip[[:]port]
+```# Name ip[[:]port]
 Local 127.0.0.1 22023
 "Local again" 127.0.0.1:22023
 # Also 22023 is default port
 localhost 127.0.0.1
-`
+```
 Servers.txt also supports Among Us [text formatting engine](https://wiki.weewoo.net/wiki/Text).
