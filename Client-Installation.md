@@ -2,7 +2,7 @@ To make mod work, you need two pieces. Custom server ([Impostor](https://github.
 <br/>After installing this mod, you need to also [setup servers.txt](https://github.com/CrowdedMods/CrowdedMod/wiki/servers.txt).
 ### Method 1 (the easiest)
 Use the installer. Coming soon.
-[comment]: <> ### Method 2 (recommended)
+<!-- ### Method 2 (recommended) --> 
 1. Download zip from [releases](https://github.com/CrowdedMods/CrowdedMod/releases)
 2. Open your Downloads folder and double click the zip file
 3. Select all files (Ctrl+A) and copy them (Ctrl+C)
