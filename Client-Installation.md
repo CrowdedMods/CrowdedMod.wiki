@@ -1,4 +1,4 @@
-To make mod work, you need two pieces. Custom server ([Impostor](https://github.com/Impostor/Impostor)) with custom plugin and a client-side mod.
+To make mod work, you need two pieces. Custom server [(Impostor) with custom plugin](https://github.com/CrowdedMods/CrowdedMod/wiki/Server-Installation) and a client-side mod.
 <br/>After installing this mod, you need to also [add custom server to the client menu](https://github.com/CrowdedMods/CrowdedMod/wiki/server).
 ### Method 1 (the easiest)
 Use the installer. Coming soon.
