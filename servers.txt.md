@@ -1,4 +1,4 @@
-This page is outdated.
+# This page is outdated.
 <br/><br/><br/><br/>Servers.txt file includes information about custom servers (you can't use Crowded Mod features in official servers). <br/>
 This file should be located in Among Us game directory and either obtained by asking server owner or by setting it up yourself.
 
