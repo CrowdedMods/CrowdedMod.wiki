@@ -12,7 +12,7 @@ Use the installer. Coming soon.
 <!-- 7. After Among Us started, in the left upper corner there should be CrowdedMod version information displayed -->
 ### Method 2 (recommended)
 1. Download [BepInEx x86](https://builds.bepis.io/projects/bepinex_be/335/BepInEx_UnityIL2CPP_x86_acedebc_6.0.0-be.335.zip)
-2. Download dll from [CurseForge](https://www.curseforge.com/among-us/mods/crowdedmod/files)
+2. Download dll from [CurseForge](https://www.curseforge.com/among-us/all-mods/crowdedmod/files)
 3. Open your Downloads folder and double click the zip file
 4. Select all files (Ctrl+A) and copy them (Ctrl+C)
 5. Open Steam library, select Among Us. Click Settings (gear icon) > Manage > Browse local files
