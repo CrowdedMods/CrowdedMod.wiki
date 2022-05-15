@@ -1,28 +1,16 @@
-To make mod work, you need two pieces. Custom server [(Impostor) with custom plugin](https://github.com/CrowdedMods/CrowdedMod/wiki/Server-Installation) and a client-side mod.
-<br/>After installing this mod, you need to also [add custom server to the client menu](https://github.com/CrowdedMods/CrowdedMod/wiki/server).
-### Method 1 (the easiest)
-Use the installer. Coming soon.
-<!-- ### Method 2 (recommended) --> 
-<!-- 1. Download zip from [releases](https://github.com/CrowdedMods/CrowdedMod/releases) -->
-<!-- 2. Open your Downloads folder and double click the zip file -->
-<!-- 3. Select all files (Ctrl+A) and copy them (Ctrl+C) -->
-<!-- 4. Open Steam library, select Among Us. Click Settings (gear icon) > Manage > Browse local files -->
-<!-- 5. A window should open. Paste files here (Ctrl+V) -->
-<!-- 6. Start Among Us **from  Steam**. Not from toolbar or shortcut or search -->
-<!-- 7. After Among Us started, in the left upper corner there should be CrowdedMod version information displayed -->
-### Method 2 (recommended)
-1. Download [BepInEx x86](https://builds.bepis.io/projects/bepinex_be/335/BepInEx_UnityIL2CPP_x86_acedebc_6.0.0-be.335.zip)
-2. Download dll from [CurseForge](https://www.curseforge.com/among-us/all-mods/crowdedmod/files)
-3. Open your Downloads folder and double click the zip file
-4. Select all files (Ctrl+A) and copy them (Ctrl+C)
-5. Open Steam library, select Among Us. Click Settings (gear icon) > Manage > Browse local files
-6. A window should open. Paste files here (Ctrl+V)
-7. Go back to Downloads and copy a DLL (LClick on the file, Ctrl+C)
-8. Go to the windows from point 6, BepInEx > plugins. And paste the file there (Ctrl+V)
-9. Start Among Us **from  Steam**. Not from toolbar or shortcut or search
+## Client mod installation
+To make mod work, you need two pieces. Custom server ([Impostor](https://github.com/Impostor/Impostor)) and a client-side mod (CrowdedMod).
+<br/>
+After installing this mod, you need to also [add custom server to the client menu](https://github.com/CrowdedMods/CrowdedMod/tree/master/docs/ServerSelection.md).
+### Method 1 (recommended)
+1. Download latest [BepInEx](https://github.com/NuclearPowered/BepInEx/releases/download/6.0.0-reactor.18%2Bstructfix/BepInEx-6.0.0-reactor.18+structfix.zip)
+2. Extract all files from zipped archive and put them in Among Us directory (where Among Us.exe is)
+3. Download [latest Reactor.dll](https://github.com/NuclearPowered/Reactor/releases) and put it in `YourAmongUsDirectory/BepInEx/plugins` (you probably have to unzip it first)
+4. Download right CrowdedMod dll from [CurseForge](https://www.curseforge.com/among-us/all-mods/crowdedmod/files) or [github releases](https://github.com/CrowdedMods/CrowdedMod/releases) and put it in `YourAmongUsDirectory/BepInEx/plugins` (you probably have to unzip it first)
+5. The first launch will take a while, be patient
+6. Enjoy!
 
-### Method 3 (for security paranoid)
-1. Set up development environment (tutorial coming soon).
-2. Install BepInEx x86
-3. Compile CrowdedMod youself and put it in BepInEx plugins folder
+> To make sure everything works correctly join local game (or any other except Freeplay) and you should see `CrowdedMod` right under your ping
 
+### Method 2 (for security paranoid)
+Just compile it yourself
